@@ -1,0 +1,18 @@
+name = "Plot"
+
+defaultTargets = ["Plot"]
+
+[[lean_lib]]
+name = "Plot"
+globs = ["Plot.*"]
+
+[[require]]
+name = "LeanPlot"
+git = "https://github.com/alok/LeanPlot"
+rev = "d43dac1545d3c514450947f099776147c27911ee"
+
+[[require]]
+name = "LeanSage"
+git = "https://github.com/oOo0oOo/LeanSage.git"
+rev = "main"
+
